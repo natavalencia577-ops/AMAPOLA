@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasaporte Textil | Mi Marca</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primario: #2c2c2c;
+            --acento: #8e8e8e;
+            --fondo: #fafafa;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--fondo);
+            color: var(--primario);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: white;
+        }
+
+        .logo {
+            font-weight: 600;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            font-size: 1.2rem;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .section-title {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--acento);
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 10px;
+            margin-top: 40px;
+        }
+
+        .hero-video {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .process-grid img {
+            width: 100%;
+            border-radius: 8px;
+            filter: grayscale(20%);
+        }
+
+        .info-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 20px;
+            border: 1px solid #eee;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #f0f0f0;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px 20px;
+            font-size: 0.8rem;
+            color: var(--acento);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">NOMBRE DE TU MARCA</div>
+        <p>Pasaporte Digital de Producto</p>
+    </header>
+
+    <div class="container">
+        
+        <h2 class="section-title">El Origen</h2>
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="URL_DE_TU_VIDEO.mp4" type="video/mp4">
+            Tu navegador no soporta video.
+        </video>
+        <p style="font-style: italic; font-size: 0.9rem; margin-top: 10px;">
+            "Cada puntada cuenta una historia de dedicación y respeto por el oficio."
+        </p>
+
+        <h2 class="section-title">Proceso Artesanal</h2>
+        <div class="process-grid">
+            <img src="URL_FOTO_CORTE" alt="Corte de tela">
+            <img src="URL_FOTO_COSTURA" alt="Costura">
+            <img src="URL_FOTO_DETALLE" alt="Detalle final">
+            <img src="URL_FOTO_TALLER" alt="Nuestro taller">
+        </div>
+
+        <h2 class="section-title">Ficha de Trazabilidad</h2>
+        <div class="info-card">
+            <span class="tag">Mano de obra local</span>
+            <span class="tag">Material Sostenible</span>
+            <p><strong>Composición:</strong> 100% Algodón Orgánico</p>
+            <p><strong>Lugar de confección:</strong> Medellín, Colombia</p>
+            <p><strong>Tiempo de producción:</strong> 4.5 horas de trabajo manual.</p>
+        </div>
+
+        <h2 class="section-title">Cuidado de la prenda</h2>
+        <p style="font-size: 0.9rem;">
+            Para prolongar la vida de esta pieza, recomendamos lavar a mano con agua fría y no usar secadora.
+        </p>
+
+    </div>
+
+    <footer>
+        &copy; 2024 Tu Marca - Transparencia Textil.
+    </footer>
+
+</body>
+</html>
